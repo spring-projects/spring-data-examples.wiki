@@ -17,3 +17,14 @@ The game is targeted at all genders specifically at young teens, who enjoy delvi
 ###Genre
 Single-player Action-Adventure
 
+###Target Rating
+The game contains cartoon, fantasy and mild violence thus fitting the category of PEGI 7, indicating the game should be targeted to 7 or older, or the category of ESRB EVERYONE 10+ indicating the minimum age to be at least 10.
+
+###Target Platform and HW requirements
+The game is targeted for the PC/Windows platform.
+
+###License
+N/A
+
+###Goals
+The goal of the game is to rediscover aspects of the Lusitanian mythology, allowing the players to learn while challenging them with different obstacles in order to stimulate the game experience in both, a fast and slower pace. The visuals and narrative will showcase an environment that promotes the immersion of the player into a fantastic ancient world.
