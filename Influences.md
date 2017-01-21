@@ -1,6 +1,6 @@
 #Influences - Brief
 
-## <Influence #1>
+## <<Influence #1>>
 * <Medium> (Television, Games, Literature, Movies, etc.)
 * /Explain why this is an influence in 1 Paragraph or less/
 ## <Influence #2>
