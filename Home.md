@@ -28,3 +28,5 @@ N/A
 
 ###Goals
 The goal of the game is to rediscover aspects of the Lusitanian mythology, allowing the players to learn while challenging them with different obstacles in order to stimulate the game experience in both, a fast and slower pace. The visuals and narrative will showcase an environment that promotes the immersion of the player into a fantastic ancient world.
+
+###Competitive Analysis
