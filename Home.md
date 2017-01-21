@@ -1,2 +1,2 @@
 # Rveti
-## Dig up our bast beliefs
+## Dig up lusitan past beliefs
